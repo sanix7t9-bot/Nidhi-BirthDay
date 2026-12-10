@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শুভ জন্মদিন নিধি</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(140deg,#080808,#29101e,#080808);
+  color: white;
+  font-family: "Noto Serif Bengali", serif;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.container {
+  max-width: 450px;
+  margin: auto;
+}
+
+h1 {
+  color: #ffb4d0;
+  animation: fade 3s;
+}
+
+.photo {
+  width: 220px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid #e99ab7;
+  box-shadow: 0 0 25px #a53d70;
+  margin: 20px auto;
+  animation: fade 3s;
+}
+
+#messages {
+  font-size: 19px;
+  line-height: 2;
+  color: #f8dce8;
+  white-space: pre-line;
+  min-height: 180px;
+}
+
+.line {
+  opacity: 0;
+  animation: fade 2s forwards;
+  margin: 22px 0;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+  margin-top: 40px;
+  color: #d99bb8;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>শুভ জন্মদিন, নিধি ❤️</h1>
+
+<img class="photo" src="Nidhi.photo.jpg" alt="Nidhi">
+
+<div id="messages"></div>
+
+<div class="footer">
+ইতি, তাফসির সানি
+</div>
+
+</div>
+
+<script>
+const messages = [
+"কেমন আছো? আশা করি ভালো আছো।",
+
+"আজ তোমার জন্মদিন। তাই কিছু কথা বলতে ইচ্ছে হলো।",
+
+"একসময় তোমাকে অনেক ভালোবেসেছিলাম। তোমাকে নিয়ে অনেক স্বপ্ন ছিল।",
+
+"আমাদের জীবনের কিছু স্মৃতি কখনো ভোলা যায় না। কিছু স্মৃতি হাসায়, আবার কিছু স্মৃতি অনেক কিছু শিখিয়ে যায়।",
+
+"একসময় অনেক কষ্ট পেয়েছি। কিন্তু সময়ের সঙ্গে নিজেকে সামলে নিয়েছি।",
+
+"আমি কাউকে দোষ দিয়ে আর পেছনে ফিরে তাকাতে চাই না। জীবন আমাকে অনেক কিছু বুঝিয়েছে।",
+
+"এখন আমি নিজের মতো ভালো থাকার চেষ্টা করছি। অতীতকে অতীতের জায়গায় রেখেছি।",
+
+"তোমার প্রতি আমার আর কোনো অভিযোগ নেই। শুধু চাই, তুমি জীবনে ভালো থাকো।",
+
+"আল্লাহ তোমার জীবনের প্রতিটি ভালো ইচ্ছা পূরণ করুন। সবসময় হাসিখুশি থেকো।",
+
+"শুভ জন্মদিন, নিধি। ভালো থেকো, সবসময়। ❤️",
+
+"এটাই হয়তো তোমাকে আমার শেষ জন্মদিনের শুভেচ্ছা। বিদায়..."
+];
+
+let index = 0;
+
+function showMessage() {
+  if (index >= messages.length) return;
+
+  const div = document.createElement("div");
+  div.className = "line";
+  div.textContent = messages[index];
+
+  document.getElementById("messages").appendChild(div);
+
+  index++;
+  setTimeout(showMessage, 4500);
+}
+
+setTimeout(showMessage, 2000);
+</script>
+
+</body>
+</html>
